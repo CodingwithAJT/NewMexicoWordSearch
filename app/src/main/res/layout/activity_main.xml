@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:weightSum="1"
+    android:background="#F0F0F0">
+
+    <!-- Title of the Game -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Search for Them All"
+        android:textSize="24sp"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:gravity="center" />
+
+    <!-- Word Search Grid -->
+    <GridLayout
+        android:id="@+id/wordSearchGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="10"
+        android:rowCount="10"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Score Text -->
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Score: 0 "
+        android:textSize="25sp"
+        android:textColor="@color/white"
+        android:background="#2196F3"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Word List Text -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:id="@+id/wordListText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Words in Grid"
+            android:textSize="16sp"
+            android:background="#4CAF50"
+            android:textColor="@color/white"
+            android:scrollbars="vertical"/>
+    </ScrollView>
+
+</LinearLayout>
