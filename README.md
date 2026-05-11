@@ -1,0 +1,1 @@
+Developed a Kotlin-based Word Search app about New Mexico featuring places, native animals, and plants. Built puzzle generation, word detection, scoring, and touch-based highlighting to create an interactive educational game experience.
